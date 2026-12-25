@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circuit Cart | Student Tech Accessories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal CSS: page-specific styles -->
+  <style>
+    .hero { background: #10343b; color: #fff; border-bottom: 8px solid #ffc43d; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong class="logo">Circuit Cart</strong>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="cart">Cart: <b id="count">0</b> items, Rs <b id="total">0</b></span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Gear that survives a semester</h1>
+      <p>Affordable tech accessories for students who study, code and game on one desk.</p>
+      <a class="button" href="#products">Browse products</a>
+    </section>
+
+    <section id="products">
+      <h2>Our products</h2>
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="audio">Audio</button>
+        <button data-filter="desk">Desk</button>
+      </div>
+      <div class="grid">
+        <article data-category="audio">
+          <img src="assets/images/headphones.svg" alt="Over-ear headphones">
+          <h3>Focus Headphones</h3>
+          <p>Soft ear cushions for long study sessions.</p>
+          <p class="price">Rs 4,500</p>
+          <button class="add" data-price="4500">Add to cart</button>
+        </article>
+        <article data-category="desk">
+          <img src="assets/images/keyboard.svg" alt="Keyboard">
+          <h3>Code Keyboard</h3>
+          <p>Compact mechanical keys with a clear click.</p>
+          <p class="price">Rs 6,800</p>
+          <button class="add" data-price="6800">Add to cart</button>
+        </article>
+        <article data-category="desk">
+          <img src="assets/images/mouse.svg" alt="Wireless mouse">
+          <h3>Glide Mouse</h3>
+          <p>Light wireless mouse that fits any bag.</p>
+          <p class="price">Rs 1,900</p>
+          <button class="add" data-price="1900">Add to cart</button>
+        </article>
+        <article data-category="audio">
+          <img src="assets/images/speaker.svg" alt="Portable speaker">
+          <h3>Room Speaker</h3>
+          <p>Small speaker with full, clear sound.</p>
+          <p class="price">Rs 3,200</p>
+          <button class="add" data-price="3200">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Why Circuit Cart</h2>
+      <p>We pick a few useful products and price them for a student budget. Every item is checked before it is packed.</p>
+      <!-- Inline CSS: single element -->
+      <p style="border-left: 5px solid #ffc43d; padding-left: 12px; font-weight: 600;">Free delivery in Karachi on orders above Rs 5,000.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <p>Email: hello@circuitcart.example | Phone: 0300-0000000 | Karachi, Pakistan</p>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text">
+        <label for="email">Email</label>
+        <input id="email" type="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Circuit Cart. Student project by Akshat Damani (42570).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

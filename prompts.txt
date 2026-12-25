@@ -1,0 +1,17 @@
+AI PROMPTS USED (content generated with Claude)
+
+1. Brand identity
+Prompt: "Act as a brand strategist. Suggest a name and one-line description for an online store selling affordable tech accessories to university students in Karachi."
+Used: Circuit Cart
+
+2. Headings and body content
+Prompt: "Write a hero headline under 6 words, a one-sentence subheading and a short 'Why us' paragraph for Circuit Cart. Simple, friendly tone."
+Used: "Gear that survives a semester" and the About text
+
+3. Product descriptions
+Prompt: "For headphones, a mechanical keyboard, a wireless mouse and a speaker, give a short product name, a description under 10 words and a realistic price in PKR."
+Used: the four product cards
+
+4. Contact details
+Prompt: "Create clearly fictional placeholder contact details for a student demo store in Karachi."
+Used: the Contact section
