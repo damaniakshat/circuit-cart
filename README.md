@@ -10,7 +10,7 @@ HTML5, CSS3 (external, internal, inline), JavaScript, AI-generated content, GitH
 2. Open `index.html` in a browser.
 
 ## Live demo
-https://YOUR-USERNAME.github.io/circuit-cart/
+https://damaniakshat.github.io/circuit-cart/
 
 ## Author
 Akshat Damani (42570)
